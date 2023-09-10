@@ -12,8 +12,26 @@ Jeronimo Perez Baquero
 
 Moisés Arrieta 
 
-[![Captura-de-pantalla-2023-08-19-102258.png](https://i.postimg.cc/wvrHg4jh/Captura-de-pantalla-2023-08-19-102258.png)](https://postimg.cc/XG9tg8FJ)
-
+1. Introduction
+        1.1 Purpose
+        1.2 Scope
+        1.3 Product Overview
+             1.3.1 Product perspective
+             1.3.2 Product funtions
+             1.3.3 User characteristics
+             1.3.4 Limitation
+        1.4 Definitions
+2. References
+3. Specific requirements
+        3.1 External Interfaces
+        3.2 Funtions 
+        3.3 Usability Requirements
+        3.4 Performance Requirements
+        3.5 Logical database Requirements
+        3.6 Design contraints
+4. Video
+5. Project management
+ 
 
 1.0. Introduction 
 
