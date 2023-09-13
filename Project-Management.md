@@ -3,3 +3,11 @@
 
 
 # Retrospective 
+
+Moisés:
+
+
+Jeronimo:
+
+
+Thomas:
