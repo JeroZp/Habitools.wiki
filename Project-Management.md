@@ -4,10 +4,10 @@
 
 # Retrospective 
 
-Moisés:
+## Moises:
 
 
-Jeronimo:
+## Jeronimo:
 
 
-Thomas:
+## Thomas: 
