@@ -1,16 +1,18 @@
 Deliverable 2: Solution design + Functionality preview 
 
 1. Architecture & Data 
-    > Deployment Diagram 
-    > Component Diagram 
-    > Data Model
+    1. 1.  Deployment Diagram 
+    1. 1. 1. Component Diagram 
+    1. 1. 1. 1.  Data Model
 1. Mockups 
 1. Repository 
 1. Video 
 1. Project management  
 
 
-1. Architecture & Data  
+
+
+1.Architecture & Data  
 
 1.1. Deployment Diagram 
 
