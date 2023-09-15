@@ -68,7 +68,7 @@ For infrastructure services you can see the account creation and user registrati
 
  
 
-** 1.3.2. Product functions ** 
+**1.3.2. Product functions** 
 
            The main capabilities of the Habitools app are intended to help users adopt and maintain habits in an easy and intuitive way to achieve their goals, the app will allow users to create personal accounts. 
 
@@ -95,7 +95,7 @@ Some conditions and restrictions that the app may have been:
 
  
 
-** 1.3.3. User characteristics **
+**1.3.3. User characteristics**
 
  
 The app will be designed for people who want to improve their habits and achieve their goals, both for people who do not have any experience in health issues or related to habits, such as health professionals. 
@@ -107,7 +107,7 @@ For people who do not have any knowledge regarding health or have not had positi
 For people who have knowledge of health issues and good practices, they will be able to access detailed data such as keeping a record of their habits and seeing the progress in graphs and visual statistics to improve their experience and have a vision of how they are doing. with your goals. 
 
 
-** 1.3.4. Limitations **
+**1.3.4. Limitations**
 
         Some limitations they may have are: 
 
@@ -155,38 +155,47 @@ For people who have knowledge of health issues and good practices, they will be 
 
  
 
-       ** 1)User Registration: ** Users should be able to create accounts using their email address and a secure password. The email address must be verified to ensure the authenticity of the account. 
+       **1)User Registration:** 
+Users should be able to create accounts using their email address and a secure password. The email address must be verified to ensure the authenticity of the account. 
 
  
-       ** 2)Goal Setting: ** Users should be able to define specific goals in categories such as health, productivity, personal skills, etc. Each goal should have a description, deadline and steps to achieve it. 
+       **2)Goal Setting:** 
+Users should be able to define specific goals in categories such as health, productivity, personal skills, etc. Each goal should have a description, deadline and steps to achieve it. 
 
   
 
-       ** 3)Activity Tracking: ** Users should be able to record daily activities related to their goals, such as exercise, skill practice, habits, etc. They should be able to add details such as duration, frequency and notes. 
+       **3)Activity Tracking:** 
+Users should be able to record daily activities related to their goals, such as exercise, skill practice, habits, etc. They should be able to add details such as duration, frequency and notes. 
 
  
 
-        ** 4)Generation of Reports and Statistics: ** The application should generate reports and visual statistics that show the user's progress towards their goals over time. Users should be able to view their activity history and see their performance in graphs. 
+        **4)Generation of Reports and Statistics:** 
+The application should generate reports and visual statistics that show the user's progress towards their goals over time. Users should be able to view their activity history and see their performance in graphs. 
 
   
 
-        ** 5)Notifications and Reminders: ** The application should send personalized notifications and reminders to motivate users to perform activities and follow their routines. Users can configure the frequency and type of notifications they want to receive. 
+        **5)Notifications and Reminders:** 
+The application should send personalized notifications and reminders to motivate users to perform activities and follow their routines. Users can configure the frequency and type of notifications they want to receive. 
 
   
 
-       ** 6)Community and Achievement Sharing: ** Users should be able to join groups or communities with similar interests to foster mutual support and collaboration. They should be able to share their achievements and progress on social networks or other platforms. 
+       **6)Community and Achievement Sharing:** 
+Users should be able to join groups or communities with similar interests to foster mutual support and collaboration. They should be able to share their achievements and progress on social networks or other platforms. 
 
   
 
-       ** 7)Privacy and Security: ** Personal data and activity logs should be protected and comply with applicable data privacy regulations. Users should have options to control who can see their information. 
+       **7)Privacy and Security:** 
+Personal data and activity logs should be protected and comply with applicable data privacy regulations. Users should have options to control who can see their information. 
 
   
 
-       ** 8)Plans and Subscriptions: ** There may be premium subscription options that provide additional features, such as advanced analytics, access to exclusive content, etc. 
+       **8)Plans and Subscriptions:** 
+There may be premium subscription options that provide additional features, such as advanced analytics, access to exclusive content, etc. 
 
   
 
-       ** 9)Cross-Platform Access: ** The application should be accessible through web browsers on desktop and mobile devices. 
+       **9)Cross-Platform Access:** 
+The application should be accessible through web browsers on desktop and mobile devices. 
 
 
 
@@ -202,63 +211,83 @@ For people who have knowledge of health issues and good practices, they will be 
 
  
 
-       ** 1) User Registration:** Users must be able to create personal accounts with basic information such as name, email, and password. 
+       **1) User Registration:** 
+Users must be able to create personal accounts with basic information such as name, email, and password. 
 
   
-       ** 2) Login:** Users must be able to log into their accounts using their registered credentials. 
+       **2) Login:** 
+Users must be able to log into their accounts using their registered credentials. 
 
   
-       ** 3) Daily Habit Log:** Users should be able to record their daily health-related habits, such as exercise, eating, and sleep. 
+       **3) Daily Habit Log:** 
+Users should be able to record their daily health-related habits, such as exercise, eating, and sleep. 
 
 
-       ** 4) Goal Setting:** Users should be able to set specific health-related goals such as losing weight, increasing physical activity, etc. 
-
-  
-       ** 5) Activity Planning:** Users should be able to plan their daily health-related activities, such as exercise, meals, and rest. 
-
-  
-       ** 6) Custom Reminders:** Users should be able to set reminders and notifications for their scheduled activities. 
+       **4) Goal Setting:** 
+Users should be able to set specific health-related goals such as losing weight, increasing physical activity, etc. 
 
   
-       ** 7) Progress Tracking:** The app should display graphs and statistics that show users' progress toward their goals. 
+       **5) Activity Planning:** 
+Users should be able to plan their daily health-related activities, such as exercise, meals, and rest. 
 
   
-       ** 8) Nutritional Database:** Users must be able to search for foods and obtain information about their nutritional values. 
+       **6) Custom Reminders:** 
+Users should be able to set reminders and notifications for their scheduled activities. 
+
+  
+       **7) Progress Tracking:** 
+The app should display graphs and statistics that show users' progress toward their goals. 
+
+  
+       **8) Nutritional Database:** 
+Users must be able to search for foods and obtain information about their nutritional values. 
 
  
-       ** 9) Suggestions and recommendations:** The application could offer suggestions and recommendations based on the user's interests and goals to help them plan and achieve their goals. 
+       **9) Suggestions and recommendations:** 
+The application could offer suggestions and recommendations based on the user's interests and goals to help them plan and achieve their goals. 
 
  
-       ** 10) Community and Collaboration:** Users may have the option to join similar interest groups or participate in collaborative challenges, encouraging interaction and mutual support. 
+       **10) Community and Collaboration:** 
+Users may have the option to join similar interest groups or participate in collaborative challenges, encouraging interaction and mutual support. 
 
-       ** 11) Achievements and rewards:** The app may give virtual achievements and rewards to users when they reach significant milestones or complete objectives. 
+       **11) Achievements and rewards:** 
+The app may give virtual achievements and rewards to users when they reach significant milestones or complete objectives. 
 
 
-       ** 12) Security and privacy:** Ensure the security of user data and provide options to adjust the privacy of shared information. 
+       **12) Security and privacy:** 
+Ensure the security of user data and provide options to adjust the privacy of shared information. 
 
 
-       ** 13) User Friendly Interface:** An intuitive and easy to use interface that allows users to navigate the app, set goals and track their progress effectively. 
+       **13) User Friendly Interface:** 
+An intuitive and easy to use interface that allows users to navigate the app, set goals and track their progress effectively. 
 
  
-       ** 14) Goal Customization:** Users should be able to adjust their goals as their progress progresses. 
+       **14) Goal Customization:** 
+Users should be able to adjust their goals as their progress progresses. 
 
 
-       ** 15) Data Export:** Users should be able to export their data, such as habit and progress logs, in a reusable format. 
+       **15) Data Export:** 
+Users should be able to export their data, such as habit and progress logs, in a reusable format. 
 
 
-       ** 16) Achievement Notifications:** Users should receive achievement notifications when they reach specific milestones in their objectives. 
+       **16) Achievement Notifications:** 
+Users should receive achievement notifications when they reach specific milestones in their objectives. 
 
 
-       ** 17) Personalized Advice:** The application must offer personalized recommendations based on the records and objectives of each user. 
+       **17) Personalized Advice:** 
+The application must offer personalized recommendations based on the records and objectives of each user. 
 
 
-       ** 18) Activity Calendar:** Users should have access to a calendar that shows their planned activities and previous records. 
+       **18) Activity Calendar:** 
+Users should have access to a calendar that shows their planned activities and previous records. 
 
 
-       ** 19) Viewing Trends:** Users should be able to see trends over time in their habits and progress. 
+       **19) Viewing Trends:** 
+Users should be able to see trends over time in their habits and progress. 
 
 
-       ** 20) Multilingual Support:** The application will offer multi-language support to reach users from different regions. 
+       **20) Multilingual Support:** 
+The application will offer multi-language support to reach users from different regions. 
 
 
 
@@ -266,49 +295,59 @@ For people who have knowledge of health issues and good practices, they will be 
 ### 3.3. Usability requirements 
 
  
-       ** Some usability requirements are:** 
+       **Some usability requirements are:** 
 
  
-        **1)Efficiency in the Record of Habits:** Users should be able to record a habit and a goal in the first session in less than 1 minute. 
+        **1)Efficiency in the Record of Habits:** 
+Users should be able to record a habit and a goal in the first session in less than 1 minute. 
 
  
-        **2)Notification Configuration Efficiency:** Users should be able to configure a custom notification in less than 20 seconds. 
+        **2)Notification Configuration Efficiency:** 
+Users should be able to configure a custom notification in less than 20 seconds. 
 
 
-        **3)Progress Tracking Efficiency:** More than 80% of users should be able to interpret their progress towards goals using graphs and statistics. 
+        **3)Progress Tracking Efficiency:** 
+More than 80% of users should be able to interpret their progress towards goals using graphs and statistics. 
 
 
-        **4)User Interface Satisfaction:** At least 85% of users must rate the user interface as "easy to use" in a satisfaction survey. 
+        **4)User Interface Satisfaction:** 
+At least 85% of users must rate the user interface as "easy to use" in a satisfaction survey. 
 
 
-        **5)Satisfaction with Tips and Resources:** At least 70% of users should find the tips and resources provided by the app useful.
+        **5)Satisfaction with Tips and Resources:** 
+At least 70% of users should find the tips and resources provided by the app useful.
 
 
 
 ### 3.4. Performance requirements 
 
-        **Some performance requirements are: **
+        **Some performance requirements are:**
 
-        **1)Response time:** The app must respond to user interactions in a reasonable amount of time, typically less than 2 seconds, to provide a smooth experience. 
-
- 
-        **2)Concurrent User Capacity:** The application must be able to handle a load of concurrent users without significantly degrading performance 
-
-
-        **3)Notification Processing Time:** Notifications and reminders must be delivered to users in a timely manner and at the specified time. 
+        **1)Response time:** 
+The app must respond to user interactions in a reasonable amount of time, typically less than 2 seconds, to provide a smooth experience. 
 
  
-        **4)Fast Page Loading:** The main pages of the application, such as the control panel and logs, should load in less than 3 seconds to avoid user frustration. 
+        **2)Concurrent User Capacity:** 
+The application must be able to handle a load of concurrent users without significantly degrading performance 
 
 
-        **5)Data Analysis Speed:** The application performs analysis and calculations, these processes must be completed in a reasonable amount of time to provide timely results. 
+        **3)Notification Processing Time:** 
+Notifications and reminders must be delivered to users in a timely manner and at the specified time. 
+
+ 
+        **4)Fast Page Loading:** 
+The main pages of the application, such as the control panel and logs, should load in less than 3 seconds to avoid user frustration. 
+
+
+        **5)Data Analysis Speed:** 
+The application performs analysis and calculations, these processes must be completed in a reasonable amount of time to provide timely results. 
 
 
 
 
 ### 3.5. Logical database requirements 
 
-       ** 1)User Information: **
+       **1)User Information:**
 
        -Types of information: name, email, password, age, gender, interests. 
 
@@ -321,7 +360,7 @@ For people who have knowledge of health issues and good practices, they will be 
        -Integrity constraints: emails must be unique; gender data must be predefined options. 
 
 
-       ** 2)Target Information: **
+       **2)Target Information:**
 
        -Types of information: goal description, deadline, category (health, skills, etc.). 
 
@@ -334,7 +373,7 @@ For people who have knowledge of health issues and good practices, they will be 
        -Completeness constraints: Deadline cannot be in the past; category must be from a predefined list. 
 
  
-       ** 3)Routine Information: **
+       **3)Routine Information:**
 
   
        -Types of information: routine name, description, days of the week in which it applies. 
@@ -349,7 +388,7 @@ For people who have knowledge of health issues and good practices, they will be 
 
  
 
-       ** 4)Activity Record Information: **
+       **4)Activity Record Information:**
 
 
        -Types of information: type of activity, duration, date and time, comments. 
@@ -364,7 +403,7 @@ For people who have knowledge of health issues and good practices, they will be 
 
  
 
-       ** 5)Progress Tracking Information: **
+       **5)Progress Tracking Information:**
 
 
        -Types of information: Progress statistics, progress graphs, unlocked achievements. 
@@ -383,10 +422,12 @@ For people who have knowledge of health issues and good practices, they will be 
 ### 3.6. Design constraints  
 
  
-       **1)**The system must comply with data privacy regulations in accordance with the legislation in force in the user's region, ensuring the protection and secure handling of personal information. 
+       **1)**
+The system must comply with data privacy regulations in accordance with the legislation in force in the user's region, ensuring the protection and secure handling of personal information. 
 
  
-       **2)**The application should integrate with the physical activity tracking API provided by third-party vendors, allowing users to automatically record their physical activity data from portable devices. 
+       **2)**
+The application should integrate with the physical activity tracking API provided by third-party vendors, allowing users to automatically record their physical activity data from portable devices. 
 
 
 
