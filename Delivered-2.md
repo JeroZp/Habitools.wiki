@@ -28,13 +28,20 @@
 
 ## 2. Mockups
 
-Página principal:
+_Página principal:_
+
 ![Mockup Principal](https://github.com/JeroZp/Habitools/assets/132799705/553a3183-304b-40c7-9884-9447804685f2)
-Página calendario:
+
+_Página calendario:_
+
 ![Mockup Calendar](https://github.com/JeroZp/Habitools/assets/132799705/5a17123a-1b7a-495e-ba5e-9b0cb61386e1)
-Página objetivos:
+
+_Página objetivos:_
+
 ![Mockup Objectives](https://github.com/JeroZp/Habitools/assets/132799705/19cf11ee-6fff-4e29-ae43-d3c7ec0676ae)
-Página recordatorios:
+
+_Página recordatorios:_
+
 ![Mockup reminders](https://github.com/JeroZp/Habitools/assets/132799705/9c41d5f3-8337-4154-b8a4-ffee5af16d93)
 
 ## 3. Repository 
