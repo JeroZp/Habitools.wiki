@@ -57,7 +57,7 @@ Habitools will be a web app where people can manage their goals through healthy 
 ### 1.3. Product Overview 
 
  
-** 1.3.1. Product perspective **
+**1.3.1. Product perspective**
 
 [![Diagrama-en-blanco-1.png](https://i.postimg.cc/dQWntPvM/Diagrama-en-blanco-1.png)](https://postimg.cc/kDbWfHBw)
 
