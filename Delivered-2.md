@@ -32,4 +32,6 @@ Deliverable 2: Solution design + Functionality preview
 
 5. Project management  
 
+[Project management](https://github.com/JeroZp/Habitools/issues)
+
  
