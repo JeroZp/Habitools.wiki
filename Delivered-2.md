@@ -25,9 +25,10 @@ Deliverable 2: Solution design + Functionality preview
 2. Mockups 
 
 3. Repository 
-
+[Repository](https://github.com/JeroZp/Habitools)
 
 4. Video 
 
 5. Project management  
+
  
