@@ -25,8 +25,15 @@ Deliverable 2: Solution design + Functionality preview
 1.3. Data Model 
 ![image](https://github.com/JeroZp/Habitools/assets/100315964/b0296b0c-bdb7-4e66-aa49-6ad07700a79c)
 
-2. Mockups 
+2. Mockups
+Página principal:
 ![Mockup Principal](https://github.com/JeroZp/Habitools/assets/132799705/553a3183-304b-40c7-9884-9447804685f2)
+Página calendario:
+![Mockup Calendar](https://github.com/JeroZp/Habitools/assets/132799705/5a17123a-1b7a-495e-ba5e-9b0cb61386e1)
+Página objetivos:
+![Mockup Objectives](https://github.com/JeroZp/Habitools/assets/132799705/19cf11ee-6fff-4e29-ae43-d3c7ec0676ae)
+Página recordatorios:
+![Mockup reminders](https://github.com/JeroZp/Habitools/assets/132799705/9c41d5f3-8337-4154-b8a4-ffee5af16d93)
 
 3. Repository 
 
