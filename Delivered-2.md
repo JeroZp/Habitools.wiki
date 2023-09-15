@@ -22,10 +22,12 @@ Deliverable 2: Solution design + Functionality preview
 
 [Component Diagram](https://lucid.app/lucidchart/94228943-2345-4c27-8cbb-f4b60f397357/edit?viewport_loc=-1410%2C-592%2C3087%2C1476%2C0_0&invitationId=inv_2e64ec7c-9308-40af-9baa-81668e815346)
 
-1.3. Data Model 
+1.3. Data Model
+
 ![image](https://github.com/JeroZp/Habitools/assets/100315964/b0296b0c-bdb7-4e66-aa49-6ad07700a79c)
 
 2. Mockups
+
 Página principal:
 ![Mockup Principal](https://github.com/JeroZp/Habitools/assets/132799705/553a3183-304b-40c7-9884-9447804685f2)
 Página calendario:
