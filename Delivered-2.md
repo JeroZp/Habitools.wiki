@@ -1,6 +1,33 @@
 Deliverable 2: Solution design + Functionality preview 
 
+1.Architecture & Data 
+   1.1. Deployment Diagram 
+   1.2. Component Diagram 
+   1.3. Data Model 
+2. Mockups
+3. Repository  
+4. Video 
+5. Project management  
+
+
 1. Architecture & Data  
 
 1.1. Deployment Diagram 
 
+[Deployment Diagram](https://lucid.app/lucidchart/invitations/accept/inv_9e152638-51b5-4990-9bac-843f731e93dd)
+
+1.2. Component Diagram  
+
+[Component Diagram](https://lucid.app/lucidchart/94228943-2345-4c27-8cbb-f4b60f397357/edit?viewport_loc=-1410%2C-592%2C3087%2C1476%2C0_0&invitationId=inv_2e64ec7c-9308-40af-9baa-81668e815346)
+
+1.3. Data Model 
+
+2. Mockups 
+
+3. Repository 
+
+
+4. Video 
+
+5. Project management  
+ 
