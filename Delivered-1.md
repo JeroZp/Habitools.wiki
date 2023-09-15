@@ -57,7 +57,7 @@ Habitools will be a web app where people can manage their goals through healthy 
 ### 1.3. Product Overview 
 
  
-**1.3.1. Product perspective **
+** 1.3.1. Product perspective **
 
 [![Diagrama-en-blanco-1.png](https://i.postimg.cc/dQWntPvM/Diagrama-en-blanco-1.png)](https://postimg.cc/kDbWfHBw)
 
@@ -68,7 +68,7 @@ For infrastructure services you can see the account creation and user registrati
 
  
 
-**1.3.2. Product functions** 
+** 1.3.2. Product functions ** 
 
            The main capabilities of the Habitools app are intended to help users adopt and maintain habits in an easy and intuitive way to achieve their goals, the app will allow users to create personal accounts. 
 
@@ -95,7 +95,7 @@ Some conditions and restrictions that the app may have been:
 
  
 
-**1.3.3. User characteristics **
+** 1.3.3. User characteristics **
 
  
 The app will be designed for people who want to improve their habits and achieve their goals, both for people who do not have any experience in health issues or related to habits, such as health professionals. 
@@ -107,7 +107,7 @@ For people who do not have any knowledge regarding health or have not had positi
 For people who have knowledge of health issues and good practices, they will be able to access detailed data such as keeping a record of their habits and seeing the progress in graphs and visual statistics to improve their experience and have a vision of how they are doing. with your goals. 
 
 
-**1.3.4. Limitations **
+** 1.3.4. Limitations **
 
         Some limitations they may have are: 
 
@@ -155,38 +155,38 @@ For people who have knowledge of health issues and good practices, they will be 
 
  
 
-       ** 1)User Registration:** Users should be able to create accounts using their email address and a secure password. The email address must be verified to ensure the authenticity of the account. 
+       ** 1)User Registration: ** Users should be able to create accounts using their email address and a secure password. The email address must be verified to ensure the authenticity of the account. 
 
  
-       ** 2)Goal Setting:** Users should be able to define specific goals in categories such as health, productivity, personal skills, etc. Each goal should have a description, deadline and steps to achieve it. 
+       ** 2)Goal Setting: ** Users should be able to define specific goals in categories such as health, productivity, personal skills, etc. Each goal should have a description, deadline and steps to achieve it. 
 
   
 
-       ** 3)Activity Tracking:** Users should be able to record daily activities related to their goals, such as exercise, skill practice, habits, etc. They should be able to add details such as duration, frequency and notes. 
+       ** 3)Activity Tracking: ** Users should be able to record daily activities related to their goals, such as exercise, skill practice, habits, etc. They should be able to add details such as duration, frequency and notes. 
 
  
 
-        ** 4)Generation of Reports and Statistics:** The application should generate reports and visual statistics that show the user's progress towards their goals over time. Users should be able to view their activity history and see their performance in graphs. 
+        ** 4)Generation of Reports and Statistics: ** The application should generate reports and visual statistics that show the user's progress towards their goals over time. Users should be able to view their activity history and see their performance in graphs. 
 
   
 
-        ** 5)Notifications and Reminders:** The application should send personalized notifications and reminders to motivate users to perform activities and follow their routines. Users can configure the frequency and type of notifications they want to receive. 
+        ** 5)Notifications and Reminders: ** The application should send personalized notifications and reminders to motivate users to perform activities and follow their routines. Users can configure the frequency and type of notifications they want to receive. 
 
   
 
-       ** 6)Community and Achievement Sharing:** Users should be able to join groups or communities with similar interests to foster mutual support and collaboration. They should be able to share their achievements and progress on social networks or other platforms. 
+       ** 6)Community and Achievement Sharing: ** Users should be able to join groups or communities with similar interests to foster mutual support and collaboration. They should be able to share their achievements and progress on social networks or other platforms. 
 
   
 
-       ** 7)Privacy and Security:** Personal data and activity logs should be protected and comply with applicable data privacy regulations. Users should have options to control who can see their information. 
+       ** 7)Privacy and Security: ** Personal data and activity logs should be protected and comply with applicable data privacy regulations. Users should have options to control who can see their information. 
 
   
 
-       ** 8)Plans and Subscriptions:** There may be premium subscription options that provide additional features, such as advanced analytics, access to exclusive content, etc. 
+       ** 8)Plans and Subscriptions: ** There may be premium subscription options that provide additional features, such as advanced analytics, access to exclusive content, etc. 
 
   
 
-       ** 9)Cross-Platform Access:** The application should be accessible through web browsers on desktop and mobile devices. 
+       ** 9)Cross-Platform Access: ** The application should be accessible through web browsers on desktop and mobile devices. 
 
 
 
