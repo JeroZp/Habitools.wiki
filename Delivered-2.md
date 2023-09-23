@@ -20,7 +20,7 @@
 
 ### 1.2. Component Diagram  
 
-![Component Diagram](data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wCEAAoHCBUVFRgVFRUVGBgYHBgRGBgSGBIYGBgSGBgaGRgUGBgcIS4lHB4rHxgYJjomKy8xNTU1GiQ7QDszPy40NTEBDAwMEA8QHhISHjElISE0NDQ2MTQxNDE0NDQ0NDQ0MTQxNDE0NDQ0MTQ0N)
+![Component Diagram](<a href='https://postimg.cc/JDL7xDtv' target='_blank'><img src='https://i.postimg.cc/85FF1LGp/Diagrama-en-blanco.png' border='0' alt='Diagrama-en-blanco'/></a>)
 
 ### 1.3. Data Model
 
