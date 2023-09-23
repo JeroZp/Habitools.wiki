@@ -16,7 +16,7 @@
 
 ### 1.1. Deployment Diagram 
 
-[Deployment Diagram](https://lucid.app/lucidchart/invitations/accept/inv_9e152638-51b5-4990-9bac-843f731e93dd)
+![Diagrama de despliegue]([![Diagrama-de-despliegue.png](https://i.postimg.cc/3w15fq0V/Diagrama-de-despliegue.png)](https://postimg.cc/PLCRP24Q))
 
 ### 1.2. Component Diagram  
 
