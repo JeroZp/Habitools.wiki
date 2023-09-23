@@ -16,7 +16,7 @@
 
 ### 1.1. Deployment Diagram 
 
-![Diagrama de despliegue]([![Diagrama-de-despliegue.png](https://i.postimg.cc/3w15fq0V/Diagrama-de-despliegue.png)](https://postimg.cc/PLCRP24Q))
+![Diagrama de despliegue](<a href='https://postimg.cc/PLCRP24Q' target='_blank'><img src='https://i.postimg.cc/3w15fq0V/Diagrama-de-despliegue.png' border='0' alt='Diagrama-de-despliegue'/></a>)
 
 ### 1.2. Component Diagram  
 
