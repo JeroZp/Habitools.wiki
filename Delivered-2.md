@@ -50,7 +50,7 @@ _Página recordatorios:_
 
 ## 4. Video 
 
-[Entrega 2 || Habitools || Proyecto Integrador 1 || Requisitos y avances de la página](https://youtu.be/qomPk9ggih0)
+
 
 ## 5. Project management  
 
