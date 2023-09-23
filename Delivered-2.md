@@ -20,7 +20,7 @@
 
 ### 1.2. Component Diagram  
 
-![Component Diagram]([![Diagrama-en-blanco.png](https://i.postimg.cc/85FF1LGp/Diagrama-en-blanco.png)](https://postimg.cc/JDL7xDtv))
+![Component Diagram](<a href='https://postimg.cc/JDL7xDtv' target='_blank'><img src='https://i.postimg.cc/85FF1LGp/Diagrama-en-blanco.png' border='0' alt='Diagrama-en-blanco'/></a>)
 
 ### 1.3. Data Model
 
