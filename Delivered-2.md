@@ -19,7 +19,7 @@
 ![Diagrama de despliegue](<a href='https://postimg.cc/PLCRP24Q' target='_blank'><img src='https://i.postimg.cc/3w15fq0V/Diagrama-de-despliegue.png' border='0' alt='Diagrama-de-despliegue'/></a>)
 
 ### 1.2. Component Diagram  
-![Component Diagram](	amt26-md6ja.webp)
+![Component Diagram](https://ibb.co/mb63r13)
 
 ### 1.3. Data Model
 
