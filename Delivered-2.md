@@ -45,7 +45,7 @@ _Página recordatorios:_
 
 ## 3. Repository 
 
-[Repository](https://github.com/JeroZp/Habitools)
+https://github.com/JeroZp/Habitools
 
 ## 4. Video 
 
