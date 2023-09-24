@@ -19,7 +19,7 @@
 ![Diagrama de despliegue](<a href='https://postimg.cc/PLCRP24Q' target='_blank'><img src='https://i.postimg.cc/3w15fq0V/Diagrama-de-despliegue.png' border='0' alt='Diagrama-de-despliegue'/></a>)
 
 ### 1.2. Component Diagram  
-![Component Diagram]([![Diagrama-en-blanco.png](https://i.postimg.cc/prsQNQfW/Diagrama-en-blanco.png)](https://postimg.cc/YLmLYWDZ))
+![Component Diagram](<a href='https://postimg.cc/YLmLYWDZ' target='_blank'><img src='https://i.postimg.cc/prsQNQfW/Diagrama-en-blanco.png' border='0' alt='Diagrama-en-blanco'/></a>)
 
 ### 1.3. Data Model
 
