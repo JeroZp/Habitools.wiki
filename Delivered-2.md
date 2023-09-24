@@ -54,6 +54,7 @@ https://github.com/JeroZp/Habitools
 ## 5. Project management  
 
 issues: https://github.com/JeroZp/Habitools/issues
+
 Weekly Meetings: https://github.com/JeroZp/Habitools/wiki/Project-Management
 
 
