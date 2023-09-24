@@ -53,6 +53,8 @@ https://github.com/JeroZp/Habitools
 
 ## 5. Project management  
 
-[Project management](https://github.com/JeroZp/Habitools/issues)
+issues: https://github.com/JeroZp/Habitools/issues
+
+
 
  
