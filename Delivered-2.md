@@ -45,11 +45,11 @@ _Página recordatorios:_
 
 ## 3. Repository 
 
-https://github.com/JeroZp/Habitools
+[https://github.com/JeroZp/Habitools](https://github.com/JeroZp/Habitools)
 
 ## 4. Video 
 
-
+[https://youtu.be/qomPk9ggih0?si=_CaAbo1roDphSudP](https://youtu.be/qomPk9ggih0?si=_CaAbo1roDphSudP)
 
 ## 5. Project management  
 
