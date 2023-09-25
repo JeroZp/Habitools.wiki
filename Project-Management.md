@@ -13,7 +13,8 @@
 # Retrospective 
 
 ## Moises:
-
+positive aspects: Several of the most important requirements were made and the respective diagrams were made.
+Negative aspects: Some things can improve, such as the organization of the requirements and activities of each member.
 
 ## Jeronimo:
 
