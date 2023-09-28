@@ -20,4 +20,6 @@ Negative aspects: Some things can improve, such as the organization of the requi
 positive aspects: The corrections have been made and we are moving forward step by step.
 Negative aspects: Lack of commitment and dedication to the development of the project.
 
-## Thomas: 
+## Tomas:
+Positive aspects: Advanced slowly but surely, making corrections and trying to organize the project deliverables. 
+Negative aspects: The organization and this also affects the team's accountability with respect to project delivery.
