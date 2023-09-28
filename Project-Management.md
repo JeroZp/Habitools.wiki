@@ -23,6 +23,6 @@ Positive aspects: The corrections have been made and we are moving forward step 
 Negative aspects: Lack of commitment and dedication to the development of the project.
 
 ## Tomas:
-Positive aspects: Advanced slowly but surely, making corrections and trying to organize the project deliverables. 
+Positive aspects: Advanced slowly but surely, making corrections and trying to organize the team with the project deliverables. 
 
-Negative aspects: The organization and this also affects the team's accountability with respect to project delivery.
+Negative aspects: Lack of organization that also affects the responsibility and dedication of the team in the delivery of the project.
