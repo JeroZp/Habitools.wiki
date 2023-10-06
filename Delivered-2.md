@@ -23,7 +23,7 @@
 
 ### 1.3. Data Model
 
-![image](https://github.com/JeroZp/Habitools/assets/100315964/b0296b0c-bdb7-4e66-aa49-6ad07700a79c)
+![image](https://github.com/JeroZp/Habitools/assets/100315964/78c688af-d83a-4570-90f4-7523e26353e6)
 
 ## 2. Mockups
 
