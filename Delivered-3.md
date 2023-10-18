@@ -12,3 +12,7 @@
     1. Weekly Meetings
     1. Retrospective
 1. Sprint Review
+
+
+## 1. Architectura y Data
+### 1.1 Deployment Diagram
