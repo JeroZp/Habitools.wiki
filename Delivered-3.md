@@ -48,10 +48,10 @@ https://github.com/JeroZp/Habitools
 ### 5.1 Backlog
 
 ### 5.2 Weekly Meetings
-
+https://github.com/JeroZp/Habitools/wiki/Project-Management#weekly-meetings
 
 ### 5.3 Retrospective
 
-
+https://github.com/JeroZp/Habitools/wiki/Project-Management#weekly-meetings
 
 ## 6.0 Sprint Review
