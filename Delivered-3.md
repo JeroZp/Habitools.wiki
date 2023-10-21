@@ -26,7 +26,8 @@
 
 ### 1.3 Data Model
 
-![](![image](https://github.com/JeroZp/Habitools/assets/100315964/78c688af-d83a-4570-90f4-7523e26353e6))
+![image](https://github.com/JeroZp/Habitools/assets/100315964/78c688af-d83a-4570-90f4-7523e26353e6)
+
 
 ## 2.0 Corporate image
 
