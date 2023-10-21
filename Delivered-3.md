@@ -47,6 +47,8 @@ https://github.com/JeroZp/Habitools
 ## 5.0 Project Management
 ### 5.1 Backlog
 
+https://github.com/JeroZp/Habitools/issues
+
 ### 5.2 Weekly Meetings
 https://github.com/JeroZp/Habitools/wiki/Project-Management#weekly-meetings
 
