@@ -55,3 +55,5 @@ https://github.com/JeroZp/Habitools/wiki/Project-Management#weekly-meetings
 https://github.com/JeroZp/Habitools/wiki/Project-Management#weekly-meetings
 
 ## 6.0 Sprint Review
+
+https://github.com/JeroZp/Habitools/issues
