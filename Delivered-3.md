@@ -16,3 +16,4 @@
 
 ## 1. Architectura y Data
 ### 1.1 Deployment Diagram
+![Deployment Diagram](https://ibb.co/TtBDf5X)
