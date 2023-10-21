@@ -24,4 +24,10 @@
 
 ![Component Diagram](<a href='https://postimg.cc/DJnY7nnz' target='_blank'><img src='https://i.postimg.cc/FRLtgH60/Diagrama-en-blanco-1.png' border='0' alt='Diagrama-en-blanco-1'/></a>)
 
-### 1.3 Data model
+### 1.3 Data Model
+
+
+
+## 2.0 Corporate image
+
+![Logo](<a href='https://postimages.org/' target='_blank'><img src='https://i.postimg.cc/NMzMLFHT/Captura-de-pantalla-2023-10-19-094412-removebg-preview.png' border='0' alt='Captura-de-pantalla-2023-10-19-094412-removebg-preview'/></a>)
