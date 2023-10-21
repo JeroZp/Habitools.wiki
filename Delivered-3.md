@@ -23,3 +23,5 @@
 ### 1.2 Componenet Diagram
 
 ![Component Diagram](<a href='https://postimg.cc/DJnY7nnz' target='_blank'><img src='https://i.postimg.cc/FRLtgH60/Diagrama-en-blanco-1.png' border='0' alt='Diagrama-en-blanco-1'/></a>)
+
+### 1.3 Data model
