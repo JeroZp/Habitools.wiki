@@ -16,4 +16,4 @@
 
 ## 1. Architectura y Data
 ### 1.1 Deployment Diagram
-![Deployment Diagram]([![Diagrama-de-despliegue-1.png](https://i.postimg.cc/jjPnpxVh/Diagrama-de-despliegue-1.png)](https://postimg.cc/sBf2SRgB))
+![Deployment Diagram](<a href='https://postimg.cc/sBf2SRgB' target='_blank'><img src='https://i.postimg.cc/jjPnpxVh/Diagrama-de-despliegue-1.png' border='0' alt='Diagrama-de-despliegue-1'/></a>)
