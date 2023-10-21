@@ -38,4 +38,20 @@ We chose this logo because blue is associated with health, and green with relaxa
 
 
 ## 3.0 Reporitory
+https://github.com/JeroZp/Habitools
 
+
+## 4.0 Video
+
+
+## 5.0 Project Management
+### 5.1 Backlog
+
+### 5.2 Weekly Meetings
+
+
+### 5.3 Retrospective
+
+
+
+## 6.0 Sprint Review
