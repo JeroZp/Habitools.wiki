@@ -1,9 +1,9 @@
 # Weekly Meetings 
 
 ### meeting Saturday August 13:
- requirements creation(todos)
- Interface design(Jeronimo)
- Workshop 1(todos)
+ * requirements creation(todos)
+ * Interface design(Jeronimo)
+ * Workshop 1(todos)
 
 ### meeting Saturday August 19:
  workshop 1 arrangements(todos)
