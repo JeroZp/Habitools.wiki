@@ -16,7 +16,7 @@
 
 ### 1.1. Deployment Diagram 
 
-![Diagrama de despliegue](<a href='https://postimg.cc/PLCRP24Q' target='_blank'><img src='https://i.postimg.cc/3w15fq0V/Diagrama-de-despliegue.png' border='0' alt='Diagrama-de-despliegue'/></a>)
+![](![Deployment Diagram](<a href='https://postimg.cc/sBf2SRgB' target='_blank'><img src='https://i.postimg.cc/jjPnpxVh/Diagrama-de-despliegue-1.png' border='0' alt='Diagrama-de-despliegue-1'/></a>))
 
 ### 1.2. Component Diagram  
 ![](![Component Diagram](<a href='https://postimg.cc/DJnY7nnz' target='_blank'><img src='https://i.postimg.cc/FRLtgH60/Diagrama-en-blanco-1.png' border='0' alt='Diagrama-en-blanco-1'/></a>))
