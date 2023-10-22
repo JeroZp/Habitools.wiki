@@ -1,14 +1,31 @@
 # Weekly Meetings 
 
 ### meeting Saturday August 13:
- requirements creation
+ requirements creation(todos)
+ Interface design(Jeronimo)
+ Workshop 1(todos)
 
 ### meeting Saturday August 19:
- workshop 1 arrangements
+ workshop 1 arrangements(todos)
 
 ### meeting Sunday September 10:
- Creation of sections
+ Creation of sections(Moisés)
+ Diagram Desings(Jeronimo y Moisés)
+ Workshop 2(Todos)
 
+### meeting Sunday September 17:
+ workshop 2 arrangements(todos)
+
+### meeting Monday October 8:
+ Calendar Creation(Moisés)
+ User register (Jeronimo)
+
+### meeting Saturday October 14:
+ Workshop 3(jeronimo Y Moisés)
+ 
+### meeting Sunday October 21:
+ Creation of the video for workshop 3(jeronimo y Moisés)
+ 
 
 # Retrospective 
 
