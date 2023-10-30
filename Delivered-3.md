@@ -32,6 +32,7 @@
 ## 2.0 Corporate image
 
 ![Logo](<a href='https://postimages.org/' target='_blank'><img src='https://i.postimg.cc/NMzMLFHT/Captura-de-pantalla-2023-10-19-094412-removebg-preview.png' border='0' alt='Captura-de-pantalla-2023-10-19-094412-removebg-preview'/></a>)
+![](https://ibb.co/1bcDpZQ)
 
 
 .
