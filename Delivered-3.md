@@ -37,6 +37,9 @@
 .
 We chose this logo because blue is associated with health, and green with relaxation, as you can see the logo is a plant that represents the good habits that people can have, on the other hand the slogan gives the illusion that Habitools It is the best option to carry out the habits.
 
+Colors:
+#42A5FF
+#6DDDD0
 
 ## 3.0 Reporitory
 https://github.com/JeroZp/Habitools
