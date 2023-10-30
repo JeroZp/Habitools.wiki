@@ -33,7 +33,7 @@
 
 ![Logo](<a href='https://postimages.org/' target='_blank'><img src='https://i.postimg.cc/NMzMLFHT/Captura-de-pantalla-2023-10-19-094412-removebg-preview.png' border='0' alt='Captura-de-pantalla-2023-10-19-094412-removebg-preview'/></a>)
 
-![]([![Captura-de-pantalla-2023-10-19-102421.png](https://i.postimg.cc/Y9qj7ZKv/Captura-de-pantalla-2023-10-19-102421.png)](https://postimg.cc/yJt7XfNK))
+<a href='https://postimg.cc/yJt7XfNK' target='_blank'><img src='https://i.postimg.cc/Y9qj7ZKv/Captura-de-pantalla-2023-10-19-102421.png' border='0' alt='Captura-de-pantalla-2023-10-19-102421'/></a>
 .
 We chose this logo because blue is associated with health, and green with relaxation, as you can see the logo is a plant that represents the good habits that people can have, on the other hand the slogan gives the illusion that Habitools It is the best option to carry out the habits.
 
