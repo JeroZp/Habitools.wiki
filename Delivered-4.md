@@ -1,1 +1,11 @@
-# Deliverable 4: PMV + Documentation
+# Deliverable 4: MVP + Documentation
+
+## Project requirements
+
+| **Requeriment identifier** | **Requeriment** | **Developed** |
+|--|--|--|
+| | | |
+| | | |
+| | | |
+| | | |
+| | | |
