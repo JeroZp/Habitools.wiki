@@ -23,11 +23,16 @@
 ### meeting Saturday October 14:
  * Workshop 3(jeronimo Y Moisés)
  
-### meeting Sunday October 21:
+### meeting Saturday October 21:
  * Creation of the video for workshop 3(jeronimo y Moisés)
 
 
-### 
+### meeting Saturday October 28:
+ * Database connection(Jeronimo y Moises)
+
+
+### meeting Sunday November 5:
+ * Retrospective
  
 
 # Retrospective 
