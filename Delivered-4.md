@@ -26,6 +26,7 @@
 | Multilingual Support | The application will offer multi-language support to reach users from different regions. | Yes |
 
 ## Poster
+![Imagen de WhatsApp 2023-11-09 a las 19 35 35_fa06545e](https://github.com/JeroZp/Habitools/assets/100315964/22f8f845-cc5e-4e67-8e8e-5f38b722e965)
 
 ## System Design
 
@@ -36,9 +37,29 @@
 ![image](https://github.com/JeroZp/Habitools/assets/100315964/78c688af-d83a-4570-90f4-7523e26353e6)
 
 ### Implementation View
-![Component Diagram](<a href='https://postimg.cc/DJnY7nnz' target='_blank'><img src='https://i.postimg.cc/FRLtgH60/Diagrama-en-blanco-1.png' border='0' alt='Diagrama-en-blanco-1'/></a>)
+<a href='https://postimg.cc/DJnY7nnz' target='_blank'><img src='https://i.postimg.cc/FRLtgH60/Diagrama-en-blanco-1.png' border='0' alt='Diagrama-en-blanco-1'/></a>
 
 ### Deployment View
-![Deployment Diagram](<a href='https://postimg.cc/sBf2SRgB' target='_blank'><img src='https://i.postimg.cc/jjPnpxVh/Diagrama-de-despliegue-1.png' border='0' alt='Diagrama-de-despliegue-1'/></a>)
+<a href='https://postimg.cc/sBf2SRgB' target='_blank'><img src='https://i.postimg.cc/jjPnpxVh/Diagrama-de-despliegue-1.png' border='0' alt='Diagrama-de-despliegue-1'/></a>
 
 ## Usability Analisis 
+
+## Future Work
+
+## Repository
+
+## Video
+
+## Project Management 
+
+# Backlog 
+https://github.com/users/JeroZp/projects/1
+
+# Weekly Meetings 
+https://github.com/JeroZp/Habitools/wiki/Project-Management#weekly-meetings
+
+# Retrospective 
+https://github.com/JeroZp/Habitools/wiki/Project-Management#weekly-meetings
+
+## Sprint Review
+https://github.com/JeroZp/Habitools/issues
