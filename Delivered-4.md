@@ -45,6 +45,8 @@
 ## Usability Analisis 
 
 ## Future Work
+Notifications: Automatic notifications are sent to users, reminding them of habits
+community: users will be able to enter a community to interact with others who share the same habits
 
 ## Repository
 https://github.com/JeroZp/Habitools
