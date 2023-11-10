@@ -25,6 +25,9 @@
  
 ### meeting Sunday October 21:
  * Creation of the video for workshop 3(jeronimo y Moisés)
+
+
+### 
  
 
 # Retrospective 
