@@ -4,21 +4,41 @@
 
 | **Requeriment identifier** | **Requeriment** | **Developed** |
 |--|--|--|
-| | | |
-| | | |
-| | | |
-| | | |
-| | | |
-| | | |
-| | | |
-| | | |
-| | | |
-| | | |
-| | | |
-| | | |
-| | | |
-| | | |
-| | | |
-| | | |
-| | | |
-| | | |
+| User registration |Users must be able to create personal accounts with basic information such as name, email, and password.| Yes |
+| Login |Users must be able to log into their accounts using their registered credentials.| Yes |
+| Daily Habit Log | Users should be able to record their daily health-related habits, such as exercise, eating, and sleep. | Yes |
+| Goal Setting |Users should be able to set specific health-related goals such as losing weight, increasing physical activity, etc.| No |
+| Activity Planning | Users should be able to plan their daily health-related activities, such as exercise, meals, and rest. | Yes |
+| Custom Reminders | Users should be able to set reminders and notifications for their scheduled activities. | No |
+| Progress Tracking | The app should display graphs and statistics that show users' progress toward their goals. | Yes |
+| Nutritional Database | Users must be able to search for foods and obtain information about their nutritional values. | No |
+| Suggestions and recommendations | The application could offer suggestions and recommendations based on the user's interests and goals to help them plan and achieve their goals. | Yes |
+| Community and Collaboration | Users may have the option to join similar interest groups or participate in collaborative challenges, encouraging interaction and mutual support. | No |
+| Achievements and rewards | The app may give virtual achievements and rewards to users when they reach significant milestones or complete objectives. | No |
+| Security and privacy | Ensure the security of user data and provide options to adjust the privacy of shared information.| Yes |
+| User Friendly Interface | An intuitive and easy to use interface that allows users to navigate the app, set goals and track their progress effectively. | Yes |
+| Goal Customization | Users should be able to adjust their goals as their progress progresses. | Yes |
+| Data Export | Users should be able to export their data, such as habit and progress logs, in a reusable format | No |
+| Achievement Notifications | Users should receive achievement notifications when they reach specific milestones in their objectives. | No |
+| Personalized Advice | The application must offer personalized recommendations based on the records and objectives of each user. | Yes |
+| Activity Calendar | Users should have access to a calendar that shows their planned activities and previous records. | Yes |
+| Viewing Trends | Users should be able to see trends over time in their habits and progress. | No |
+| Multilingual Support | The application will offer multi-language support to reach users from different regions. | Yes |
+
+## Poster
+
+## System Design
+
+### Logic View
+[![Diagrama-en-blanco-1.png](https://i.postimg.cc/dQWntPvM/Diagrama-en-blanco-1.png)](https://postimg.cc/kDbWfHBw)
+
+### Data Model
+![image](https://github.com/JeroZp/Habitools/assets/100315964/78c688af-d83a-4570-90f4-7523e26353e6)
+
+### Implementation View
+![Component Diagram](<a href='https://postimg.cc/DJnY7nnz' target='_blank'><img src='https://i.postimg.cc/FRLtgH60/Diagrama-en-blanco-1.png' border='0' alt='Diagrama-en-blanco-1'/></a>)
+
+### Deployment View
+![Deployment Diagram](<a href='https://postimg.cc/sBf2SRgB' target='_blank'><img src='https://i.postimg.cc/jjPnpxVh/Diagrama-de-despliegue-1.png' border='0' alt='Diagrama-de-despliegue-1'/></a>)
+
+## Usability Analisis 
