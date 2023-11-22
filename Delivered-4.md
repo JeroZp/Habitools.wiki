@@ -56,6 +56,8 @@ https://github.com/JeroZp/Habitools
 ## Video
 
 ## Project Management 
+# Deployment project
+http://34.30.9.195//
 
 # Backlog 
 https://github.com/users/JeroZp/projects/1
