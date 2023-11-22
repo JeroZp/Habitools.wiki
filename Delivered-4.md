@@ -54,7 +54,7 @@
 ## Repository
 https://github.com/JeroZp/Habitools
 ## Video
-
+https://youtu.be/kNsydtkMv2o
 ## Project Management 
 # Deployment project
 http://34.30.9.195//
